@@ -48,7 +48,7 @@ mclaude
 
 One program, for macOS and Linux, checked against the checksum of its release. It uses the Claude Code you already have, 2.1.323 or later, and installs nothing else. The first run finds the Claude Code folders on your machine and asks which ones to use.
 
-> **Status:** early. Developed and tested on Linux. The macOS builds have not been run yet.
+> **Status:** early. Developed and tested on Linux, and run by hand on one Mac.
 
 <details>
 <summary>Other ways to install</summary>

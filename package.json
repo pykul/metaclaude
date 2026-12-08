@@ -1,7 +1,7 @@
 {
   "name": "metaclaude",
   "version": "0.3.0",
-  "description": "Attach any conversation, memory file or skill to any Claude Code session, from any of your accounts. All of it sits in one library that you can search from any session, and a conversation never has to be loaded in full. Pin what every session should know. For Claude Code in the terminal.",
+  "description": "Attach any conversation, memory file or skill to any Claude Code session, from any of your accounts. All of it sits in one library that you can search from any session, and a conversation never has to be loaded in full. Pin what every session should know. For Claude Code in the terminal, on macOS and Linux.",
   "license": "Apache-2.0",
   "private": true,
   "type": "module",
