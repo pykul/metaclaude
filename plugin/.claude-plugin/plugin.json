@@ -1,0 +1,9 @@
+{
+  "name": "mclaude",
+  "version": "0.3.0",
+  "description": "Metaclaude inside a session: /mclaude opens the library of what this instance holds, its memory files, skills and conversations, to read, search, attach and pin. Attached conversations are searched on request and never loaded whole. It needs the mclaude program. The mclaude launcher adds your other accounts.",
+  "author": {
+    "name": "pykul",
+    "url": "https://github.com/pykul/metaclaude"
+  }
+}

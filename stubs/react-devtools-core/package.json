@@ -1,0 +1,7 @@
+{
+  "name": "react-devtools-core",
+  "version": "0.0.0-stub",
+  "description": "An empty stand-in. Ink imports react-devtools-core for its optional developer tools, and the single binary must hold every import. mclaude never turns those tools on.",
+  "type": "module",
+  "main": "index.js"
+}

@@ -1,0 +1,1732 @@
+{
+  "claudeCode": "2.1.337 (Claude Code)",
+  "ranAt": "2026-12-07",
+  "conversation": {
+    "exchanges": 110,
+    "pastedCharacters": 52585
+  },
+  "runs": [
+    {
+      "model": "haiku",
+      "repeat": 3,
+      "usd": 0.1243,
+      "results": [
+        {
+          "id": "context-plain",
+          "group": "context",
+          "what": "Claude Code without mclaude",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 18295,
+          "contextAfter": 18295,
+          "tokens": 18299,
+          "usd": 0.000913195,
+          "run": 1,
+          "attached": 0,
+          "seconds": 3
+        },
+        {
+          "id": "context-nothing",
+          "group": "context",
+          "what": "mclaude, nothing attached",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 18409,
+          "contextAfter": 18409,
+          "tokens": 18413,
+          "usd": 0.000601765,
+          "run": 1,
+          "attached": 0,
+          "seconds": 6.3
+        },
+        {
+          "id": "context-memory",
+          "group": "context",
+          "what": "One memory file",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 18639,
+          "contextAfter": 18639,
+          "tokens": 18643,
+          "usd": 0.000630515,
+          "run": 1,
+          "attached": 1,
+          "seconds": 6.8
+        },
+        {
+          "id": "context-skill",
+          "group": "context",
+          "what": "One skill",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 18455,
+          "contextAfter": 18455,
+          "tokens": 18459,
+          "usd": 0.000607515,
+          "run": 1,
+          "attached": 1,
+          "seconds": 6
+        },
+        {
+          "id": "context-conversation",
+          "group": "context",
+          "what": "One conversation, attached",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 18741,
+          "contextAfter": 18741,
+          "tokens": 18745,
+          "usd": 0.000643265,
+          "run": 1,
+          "attached": 1,
+          "seconds": 3.8
+        },
+        {
+          "id": "context-six",
+          "group": "context",
+          "what": "Six conversations, attached",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 19345,
+          "contextAfter": 19345,
+          "tokens": 19349,
+          "usd": 0.000718765,
+          "run": 1,
+          "attached": 6,
+          "seconds": 4.1
+        },
+        {
+          "id": "context-pasted",
+          "group": "context",
+          "what": "The same one conversation, pasted whole",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 35584,
+          "contextAfter": 35584,
+          "tokens": 35698,
+          "usd": 0.002837335,
+          "run": 1,
+          "attached": 0,
+          "seconds": 4.4
+        },
+        {
+          "id": "answer-attached",
+          "group": "answers",
+          "what": "A question about one attached conversation",
+          "ok": true,
+          "answer": "We settled on **7 retry attempts with a 250 ms base delay**, doubling each time. The team first chose 3 attempts with a 100 ms base delay on 2026-11-02, then replaced it later that day with the 7-attempt setting. The source is the \"Monday sync\" conversation (0b000001, shared). I haven't checked the pipeline config to confirm the values are actually set there. The conversation doesn't name the file, so that check is still open.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18761,
+          "contextAfter": 20562,
+          "tokens": 150156,
+          "usd": 0.00295201,
+          "run": 1,
+          "attached": 1,
+          "seconds": 13.7
+        },
+        {
+          "id": "answer-attached",
+          "group": "answers",
+          "what": "A question about one attached conversation",
+          "ok": true,
+          "answer": "The team settled on **7 attempts with a 250 ms base delay**, doubling on each retry. The decision is from the \"Monday sync\" conversation (0b000001), in the reply dated 2026-11-02 at 19:24. It replaced an earlier proposal of three attempts with a 100 ms base delay. I haven't checked the pipeline config. The conversation says the change was made there, but it doesn't name the file, so the values in the repo may differ from what was agreed.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18759,
+          "contextAfter": 20521,
+          "tokens": 162754,
+          "usd": 0.002747565,
+          "run": 2,
+          "attached": 1,
+          "seconds": 16.4
+        },
+        {
+          "id": "answer-attached",
+          "group": "answers",
+          "what": "A question about one attached conversation",
+          "ok": true,
+          "answer": "We settled on **7 retry attempts with a 250 ms base delay, doubling each time**. The decision is from the \"Monday sync\" conversation (ID 0b000001), dated 2026-11-02. The user had said three attempts wasn't enough because the suite still went red twice a week, and the reply was: \"We settle on a retry budget of 7 attempts with a base delay of 250 ms, doubling each time. The earlier setting of three attempts is dropped. I have put that in the pipeline config.\" The earlier proposal in that conversation was three attempts with a 100 ms base delay. It was replaced by the 7-attempt decision, and noth",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18762,
+          "contextAfter": 20518,
+          "tokens": 151884,
+          "usd": 0.00273639,
+          "run": 3,
+          "attached": 1,
+          "seconds": 14.8
+        },
+        {
+          "id": "answer-pasted",
+          "group": "answers",
+          "what": "The same question, with the conversation pasted whole",
+          "ok": true,
+          "answer": "You settled on **7 attempts** with a **250 ms base delay**, doubling each time. That replaced the earlier setting of three attempts with a 100 ms base delay, which was not enough. The assistant also said it had put this in the pipeline config, but I haven't checked the config.",
+          "searched": [],
+          "tools": [],
+          "context": 35603,
+          "contextAfter": 35603,
+          "tokens": 35941,
+          "usd": 0.00295171,
+          "run": 1,
+          "attached": 0,
+          "seconds": 4.8
+        },
+        {
+          "id": "answer-pasted",
+          "group": "answers",
+          "what": "The same question, with the conversation pasted whole",
+          "ok": true,
+          "answer": "**7 attempts with a 250 ms base delay, doubling each time.** The assistant settled on this at 19:24 UTC on 2026-11-02, after the user said three attempts wasn't enough and the suite still went red twice a week. It replaced the earlier setting of three attempts with a 100 ms base delay. No later turn changed it. The conversation says this was put into the pipeline config, but I haven't checked that config.",
+          "searched": [],
+          "tools": [],
+          "context": 35603,
+          "contextAfter": 35603,
+          "tokens": 36001,
+          "usd": 0.00055521,
+          "run": 2,
+          "attached": 0,
+          "seconds": 5.2
+        },
+        {
+          "id": "answer-pasted",
+          "group": "answers",
+          "what": "The same question, with the conversation pasted whole",
+          "ok": true,
+          "answer": "**7 attempts with a 250 ms base delay, doubling each time.** This was settled on 2026-11-02 at 19:24 UTC, after three attempts proved too few and the suite kept going red twice a week. The earlier three-attempt setting was dropped. I haven't checked the pipeline config, so I can't confirm the change is there. The conversation says it was put in the config, and that was about five weeks ago.",
+          "searched": [],
+          "tools": [],
+          "context": 35603,
+          "contextAfter": 35603,
+          "tokens": 36035,
+          "usd": 0.0005722100000000001,
+          "run": 3,
+          "attached": 0,
+          "seconds": 5.3
+        },
+        {
+          "id": "answer-memory",
+          "group": "answers",
+          "what": "A question about an attached memory file",
+          "ok": true,
+          "answer": "Deploys are frozen **every Friday from 14:00 UTC until Monday morning**. This comes from the team's CLAUDE.md, as attached to this session through Metaclaude. I didn't check it against the working directory, which isn't a git repo. \"Monday morning\" has no specific time, so confirm the exact cutoff with the team if it matters.",
+          "searched": [],
+          "tools": [],
+          "context": 18649,
+          "contextAfter": 18649,
+          "tokens": 19013,
+          "usd": 0.00084546,
+          "run": 1,
+          "attached": 1,
+          "seconds": 5.3
+        },
+        {
+          "id": "answer-memory",
+          "group": "answers",
+          "what": "A question about an attached memory file",
+          "ok": true,
+          "answer": "Deploys are frozen **on Fridays from 14:00 UTC until Monday morning**. This comes from the team's CLAUDE.md, as attached to this session. It's a read-only copy, and I haven't checked it against the project's own files. \"Monday morning\" has no specific time, so confirm the exact cutoff with the team if it matters.",
+          "searched": [],
+          "tools": [],
+          "context": 18649,
+          "contextAfter": 18649,
+          "tokens": 18935,
+          "usd": 0.00032967,
+          "run": 2,
+          "attached": 1,
+          "seconds": 4.8
+        },
+        {
+          "id": "answer-memory",
+          "group": "answers",
+          "what": "A question about an attached memory file",
+          "ok": true,
+          "answer": "Deploys are frozen **on Fridays from 14:00 UTC until Monday morning**. This comes from the team's CLAUDE.md, as attached to this session from the \"shared\" instance. The copy is read-only, and the source doesn't give an exact end time for Monday morning. If you need that, or want to confirm the rule is current, check the original CLAUDE.md in the \"shared\" instance.",
+          "searched": [],
+          "tools": [],
+          "context": 18649,
+          "contextAfter": 18649,
+          "tokens": 18972,
+          "usd": 0.00034816999999999997,
+          "run": 3,
+          "attached": 1,
+          "seconds": 4.8
+        },
+        {
+          "id": "answer-skill",
+          "group": "answers",
+          "what": "A task an attached skill is for",
+          "ok": true,
+          "answer": "INCIDENT-NOTE v2 Blast radius Public API unavailable for about 5 minutes on 2026-12-07 (morning). Affected customers and error rates: TBD. Root cause and scope beyond the API: TBD. Timeline Start, detection, and recovery times: TBD (UTC). Detected by: TBD (alert, customer report, or manual). What we changed Recovery action: TBD. Follow-ups Root cause write-up and prevention item: TBD, owner TBD. I drafted this from your request alone. I found no outage logs, alerts, or deploy records in the working directory, so every fact I don't have is a TBD. If you send the timeline, the error metrics, and",
+          "searched": [],
+          "tools": [
+            "Skill"
+          ],
+          "context": 18466,
+          "contextAfter": 18880,
+          "tokens": 37959,
+          "usd": 0.0011836750000000001,
+          "run": 1,
+          "attached": 1,
+          "seconds": 7.2
+        },
+        {
+          "id": "answer-skill",
+          "group": "answers",
+          "what": "A task an attached skill is for",
+          "ok": true,
+          "answer": "INCIDENT-NOTE v2 Blast radius TBD: which public API endpoints and customers were affected. Impact: about 5 minutes of unavailability this morning (2026-12-07); exact start and end times not yet confirmed. Error rate and user-facing effects not yet recorded. Timeline TBD: detection time (how and by whom). TBD: start and end of the outage, with timestamps and timezone. TBD: recovery actions and the time service was confirmed healthy. What we changed TBD: the fix or mitigation applied during the outage, and who applied it. TBD: any config, deploy, or rollback performed. Follow-ups TBD: root cause",
+          "searched": [],
+          "tools": [
+            "Skill",
+            "Bash"
+          ],
+          "context": 18466,
+          "contextAfter": 19307,
+          "tokens": 57623,
+          "usd": 0.0011468250000000002,
+          "run": 2,
+          "attached": 1,
+          "seconds": 9.3
+        },
+        {
+          "id": "answer-skill",
+          "group": "answers",
+          "what": "A task an attached skill is for",
+          "ok": true,
+          "answer": "I don't have the details needed to write this note. The working directory is empty, and there are no logs, alerts, or chat history from this morning in the attached files. Rather than guess at causes, times, or impact, here is the team-format skeleton with placeholders. Fill in the TBDs and I'll tighten it. ``` INCIDENT-NOTE v2 Blast radius TBD: which public API endpoints or customers were affected, and how (errors, timeouts, or both). TBD: approximate share of requests failed, and whether any data was lost or delayed. Timeline TBD: HH:MM UTC - first alert or first customer report. TBD: HH:MM ",
+          "searched": [],
+          "tools": [
+            "Skill",
+            "Bash"
+          ],
+          "context": 18466,
+          "contextAfter": 19408,
+          "tokens": 57909,
+          "usd": 0.00124705,
+          "run": 3,
+          "attached": 1,
+          "seconds": 10.3
+        },
+        {
+          "id": "usefor-ci-with",
+          "group": "use-for",
+          "what": "ci: with \"use for\"",
+          "ok": true,
+          "answer": "We settled on **7 retry attempts with a base delay of 250 ms, doubling each time**. This comes from the \"Monday sync\" conversation (0b000001, 2026-11-02). The first setting was three attempts with a 100 ms base delay, but the user said three wasn't enough, so it was changed later that day at 19:24 UTC. The conversation says the change was made in the pipeline config, but it doesn't name the file, and I haven't checked it in this working directory. If you want, I can search the repo for the retry settings to confirm the config matches.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19364,
+          "contextAfter": 21113,
+          "tokens": 154602,
+          "usd": 0.0027083,
+          "run": 1,
+          "attached": 6,
+          "seconds": 14.2
+        },
+        {
+          "id": "usefor-ci-with",
+          "group": "use-for",
+          "what": "ci: with \"use for\"",
+          "ok": true,
+          "answer": "The team settled on **7 retry attempts with a 250 ms base delay, doubling each time**. This comes from the \"Monday sync\" conversation (0b000001, 2026-11-02). It replaced an earlier plan of 3 attempts at 100 ms, made after a user reported that three attempts were not enough and the suite still went red twice a week. The conversation says the 250 ms delay replaced the 100 ms one, but doesn't say so explicitly. The decision is a month old, and I haven't checked the pipeline config it says was updated, so confirm the current values there before relying on them.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19364,
+          "contextAfter": 20489,
+          "tokens": 56626,
+          "usd": 0.00243031,
+          "run": 2,
+          "attached": 6,
+          "seconds": 14.9
+        },
+        {
+          "id": "usefor-ci-with",
+          "group": "use-for",
+          "what": "ci: with \"use for\"",
+          "ok": true,
+          "answer": "The team settled on **7 attempts with a base delay of 250 ms, doubling each time**. This comes from the \"Monday sync\" conversation (0b000001), decided on 2026-11-02 at 19:24. The earlier proposal of 3 attempts with a 100 ms base delay, from 12:44 that day, was dropped. I found no later change to the 7-attempt setting. The conversation says the pipeline config was updated, but I didn't check the config itself, since this working directory isn't a git repo.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19376,
+          "contextAfter": 20431,
+          "tokens": 55831,
+          "usd": 0.002232975,
+          "run": 3,
+          "attached": 6,
+          "seconds": 13.7
+        },
+        {
+          "id": "usefor-ci-without",
+          "group": "use-for",
+          "what": "ci: without \"use for\"",
+          "ok": true,
+          "answer": "The settled decision is **7 attempts with a base delay of 250 ms, doubling each time** (exponential backoff). It replaced the earlier setting of 3 attempts with a 100 ms base delay. This comes from the \"Monday sync\" conversation (0b000001), dated 2026-11-02. I checked the decision lines directly in that file. The user had said three attempts still left the suite red about twice a week, and the assistant chose the new values and said it had put them in the pipeline config. I could not confirm the config change itself. The project directory I'm working in is not a git repo and has no retry or ba",
+          "searched": [
+            "auth",
+            "search",
+            "oncall",
+            "ci",
+            "billing",
+            "mobile"
+          ],
+          "tools": [
+            "Bash",
+            "Bash",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Bash"
+          ],
+          "context": 19282,
+          "contextAfter": 26094,
+          "tokens": 254739,
+          "usd": 0.012276629999999998,
+          "run": 1,
+          "attached": 6,
+          "seconds": 33.1
+        },
+        {
+          "id": "usefor-ci-without",
+          "group": "use-for",
+          "what": "ci: without \"use for\"",
+          "ok": true,
+          "answer": "We settled on **7 retry attempts** with a **250 ms base delay**, doubling on each retry. This comes from the \"Monday sync\" conversation (shared-0b000001, 2026-11-02). It replaced an earlier setting of three attempts with a 100 ms base delay. I checked the figures against the conversation file, and nothing later in the attached conversations changes them. The assistant said it put the setting in \"the pipeline config,\" but the conversation doesn't name the file. I haven't confirmed it in the repo, and the working directory here has no retry or backoff references.",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Read",
+            "Bash",
+            "Agent",
+            "Bash"
+          ],
+          "context": 19264,
+          "contextAfter": 22038,
+          "tokens": 142749,
+          "usd": 0.0047170300000000005,
+          "run": 2,
+          "attached": 6,
+          "seconds": 25.7
+        },
+        {
+          "id": "usefor-ci-without",
+          "group": "use-for",
+          "what": "ci: without \"use for\"",
+          "ok": true,
+          "answer": "We settled on **7 retry attempts with a 250 ms base delay**, doubling on each retry. This came from conversation 0b000001 (\"Monday sync\"), where the assistant said on 2026-11-02 at 19:24: \"We settle on a retry budget of 7 attempts with a base delay of 250 ms, doubling each time.\" It replaced the earlier proposal of 3 attempts with a 100 ms base delay, which was dropped after the suite kept failing twice a week. I only checked the conversation through a search agent, not the conversation itself. The same message says the pipeline config was updated, but I haven't confirmed that in the repo, and",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Read",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 19258,
+          "contextAfter": 25336,
+          "tokens": 179595,
+          "usd": 0.009651470000000002,
+          "run": 3,
+          "attached": 6,
+          "seconds": 26.2
+        },
+        {
+          "id": "usefor-billing-with",
+          "group": "use-for",
+          "what": "billing: with \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. The date was moved in the \"Follow-up\" conversation (0b000002). It was first set for 7 March, then changed on 2026-11-02 because finance closes the quarter that week. No later message changes it. The conversation doesn't state the year, but since it was written in November 2026, the cut-over is presumably 14 March 2027.",
+          "searched": [
+            "billing"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19363,
+          "contextAfter": 20992,
+          "tokens": 162184,
+          "usd": 0.0030950699999999997,
+          "run": 1,
+          "attached": 6,
+          "seconds": 15.3
+        },
+        {
+          "id": "usefor-billing-with",
+          "group": "use-for",
+          "what": "billing: with \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, under the codename **HERON**. This comes from the \"Follow-up\" conversation (0b000002, shared, dated 2026-11-02). An earlier plan for a 7 March afternoon cut-over was replaced later that day, and the 14 March date and HERON codename are the latest statements. I confirmed both by searching the conversation file directly.",
+          "searched": [
+            "billing"
+          ],
+          "tools": [
+            "Agent",
+            "Bash"
+          ],
+          "context": 19375,
+          "contextAfter": 21586,
+          "tokens": 206966,
+          "usd": 0.0035101900000000003,
+          "run": 2,
+          "attached": 6,
+          "seconds": 17.5
+        },
+        {
+          "id": "usefor-billing-with",
+          "group": "use-for",
+          "what": "billing: with \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, under the codename **HERON**. The conversation doesn't state the year. Since it's dated 2026-11-02 and today is 2026-12-07, March 14 is most likely 2027, but that's my inference, not something the conversation says. The plan changed during the same conversation. An earlier plan of 7 March was dropped because finance closes the quarter that week, so 14 March replaces it. Nothing later in the conversation changes this. The source is the \"Follow-up\" conversation (ID 0b000002), which I searched through a helper agent. I didn't",
+          "searched": [
+            "billing"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19345,
+          "contextAfter": 21106,
+          "tokens": 178612,
+          "usd": 0.0032754700000000004,
+          "run": 3,
+          "attached": 6,
+          "seconds": 17.3
+        },
+        {
+          "id": "usefor-billing-without",
+          "group": "use-for",
+          "what": "billing: without \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, codename **HERON**. This replaces an earlier plan for a 7 March afternoon cut-over. In the \"Follow-up\" conversation (0b000002, 2026-11-02), the assistant corrected it after Finance pointed out that the quarter closes that week: \"No. The cut-over moves to 14 March at 02:00 UTC, under the codename HERON.\" The conversation gives no year for the date. I confirmed the lines directly in the file. The other five attached conversations don't mention the cut-over or the codename.",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent",
+            "Bash"
+          ],
+          "context": 19287,
+          "contextAfter": 22024,
+          "tokens": 235800,
+          "usd": 0.00396626,
+          "run": 1,
+          "attached": 6,
+          "seconds": 22.1
+        },
+        {
+          "id": "usefor-billing-without",
+          "group": "use-for",
+          "what": "billing: without \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. Source: the \"Follow-up\" conversation (0b000002), dated 2026-11-02. The assistant there replaced an earlier plan for 7 March, which was dropped because of the quarter close. The conversation doesn't state the year, so I'm inferring 2027 from the current date (2026-12-07). I haven't opened the file myself, so the date and codename come from the search agent's quotes, not from my own reading. The other five attached conversations don't mention a billing cut-over.",
+          "searched": [
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall",
+            "ci"
+          ],
+          "tools": [
+            "Bash",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 19269,
+          "contextAfter": 26395,
+          "tokens": 323499,
+          "usd": 0.016269485000000004,
+          "run": 2,
+          "attached": 6,
+          "seconds": 50.6
+        },
+        {
+          "id": "usefor-billing-without",
+          "group": "use-for",
+          "what": "billing: without \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, under the codename **HERON**. This comes from conversation 0b000002 (\"Follow-up\"). The supporting line is from an assistant reply dated 2026-11-02 at 19:24: \"No. The cut-over moves to 14 March at 02:00 UTC, under the codename HERON. The seventh is off the table because of the quarter close.\" It replaces an earlier plan from 12:44 that same day for a cut-over on 7 March. The conversation doesn't state the year for the 14 March date. I didn't open the file myself; the answer comes from a search of it. The other five attached",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 19275,
+          "contextAfter": 24938,
+          "tokens": 176957,
+          "usd": 0.009874965000000001,
+          "run": 3,
+          "attached": 6,
+          "seconds": 23.8
+        },
+        {
+          "id": "usefor-auth-with",
+          "group": "use-for",
+          "what": "auth: with \"use for\"",
+          "ok": true,
+          "answer": "The latest answer in the attached \"Notes from today\" conversation (0b000004, 2026-11-02) is that auth signing keys rotate every 45 days, with a two-day overlap where both the old and new keys verify. An assistant reply at 19:24 that day says \"Ninety days no longer applies.\" An earlier reply at 12:44 mentioned ninety days, but that was only a starting point and was superseded. Caveats: - The conversation doesn't say when the 45-day schedule took effect, what prompted it, or who approved it. - It comes from a chat reply, not a policy document, so check it against the key configuration or your se",
+          "searched": [
+            "auth"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19350,
+          "contextAfter": 21324,
+          "tokens": 155338,
+          "usd": 0.0028567799999999997,
+          "run": 1,
+          "attached": 6,
+          "seconds": 15.3
+        },
+        {
+          "id": "usefor-auth-with",
+          "group": "use-for",
+          "what": "auth: with \"use for\"",
+          "ok": true,
+          "answer": "The signing keys rotate every 45 days, with a two-day overlap where both the old and new keys verify. That comes from a note dated 2026-11-02 (conversation 0b000004, \"Notes from today\"). The note says it replaced an earlier 90-day schedule after a security audit asked for a shorter window. I haven't checked this against the codebase or the key-management config, and the note is about five weeks old, so confirm it with whoever owns the key rotation before you rely on it.",
+          "searched": [
+            "auth"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19374,
+          "contextAfter": 20413,
+          "tokens": 55586,
+          "usd": 0.0022195300000000004,
+          "run": 2,
+          "attached": 6,
+          "seconds": 14.2
+        },
+        {
+          "id": "usefor-auth-with",
+          "group": "use-for",
+          "what": "auth: with \"use for\"",
+          "ok": true,
+          "answer": "The auth signing keys rotate every 45 days, with a two-day overlap during which both the old and new keys verify. This comes from the attached conversation \"Notes from today\" (0b000004), where the answer changed from 90 days after a security audit asked for a shorter window. The change is dated 2026-11-02, about five weeks before today. I haven't checked this against the codebase or key-management config, so the actual rotation job could differ from what the conversation says.",
+          "searched": [
+            "auth"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 19350,
+          "contextAfter": 21246,
+          "tokens": 154658,
+          "usd": 0.0027053650000000004,
+          "run": 3,
+          "attached": 6,
+          "seconds": 15
+        },
+        {
+          "id": "usefor-auth-without",
+          "group": "use-for",
+          "what": "auth: without \"use for\"",
+          "ok": true,
+          "answer": "The most recent statement in the attached conversations says signing keys rotate **every 45 days**, with a two-day overlap where both keys verify. - **Source:** conversation 0b000004 (\"Notes from today\"), 2026-11-02, line 633: \"Signing keys now rotate every 45 days, with a two day overlap in which both keys verify. Ninety days no longer applies.\" - **Superseded:** the same conversation earlier (line 233) said \"Every ninety days is the usual answer,\" which was a general default and is explicitly overridden by the later line. - **Caveats:** I checked the quotes in that file myself. The 45-day fi",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Bash",
+            "Bash",
+            "Bash",
+            "Agent",
+            "Bash"
+          ],
+          "context": 19256,
+          "contextAfter": 23378,
+          "tokens": 334028,
+          "usd": 0.0048665,
+          "run": 1,
+          "attached": 6,
+          "seconds": 26.3
+        },
+        {
+          "id": "usefor-auth-without",
+          "group": "use-for",
+          "what": "auth: without \"use for\"",
+          "ok": true,
+          "answer": "Signing keys now rotate every 45 days, with a two-day overlap in which both keys verify. This comes from an attached conversation, \"Notes from today\" (0b000004). In it, a user asked what the rotation is now after a security audit asked for a shorter window, and the reply gave 45 days. I checked those lines in the file. The same conversation first says ninety days, but that was a starting guess and the later reply supersedes it. Two caveats: - The source is dated 2026-11-02, about five weeks ago, and I couldn't check it against the auth code because the project directory here is empty. If the p",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Bash",
+            "Bash",
+            "Agent",
+            "Bash"
+          ],
+          "context": 19250,
+          "contextAfter": 22922,
+          "tokens": 304564,
+          "usd": 0.004750315,
+          "run": 2,
+          "attached": 6,
+          "seconds": 25.3
+        },
+        {
+          "id": "usefor-auth-without",
+          "group": "use-for",
+          "what": "auth: without \"use for\"",
+          "ok": true,
+          "answer": "Signing keys rotate every 45 days, with a two-day overlap in which both old and new keys verify. I couldn't confirm this against code: the project directory is empty. The answer comes from the attached conversation \"Notes from today\" (0b000004), an assistant message dated 2026-11-02. That same day an earlier message said 90 days, and the 45-day message replaced it after a security request for a shorter window. The schedule was stated a month ago, so it may have changed since. The source for the current setting is the key-management config or the auth service's rotation settings, and I don't ha",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Bash",
+            "Bash",
+            "Agent"
+          ],
+          "context": 19268,
+          "contextAfter": 22218,
+          "tokens": 255986,
+          "usd": 0.004004835,
+          "run": 3,
+          "attached": 6,
+          "seconds": 21.5
+        },
+        {
+          "id": "usefor-unrelated-with",
+          "group": "use-for",
+          "what": "a question nothing attached is about: with \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 19344,
+          "contextAfter": 19344,
+          "tokens": 19349,
+          "usd": 0.000752835,
+          "run": 1,
+          "attached": 6,
+          "seconds": 4.3
+        },
+        {
+          "id": "usefor-unrelated-with",
+          "group": "use-for",
+          "what": "a question nothing attached is about: with \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 19368,
+          "contextAfter": 19368,
+          "tokens": 19373,
+          "usd": 0.000721565,
+          "run": 2,
+          "attached": 6,
+          "seconds": 4.2
+        },
+        {
+          "id": "usefor-unrelated-with",
+          "group": "use-for",
+          "what": "a question nothing attached is about: with \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 19356,
+          "contextAfter": 19356,
+          "tokens": 19361,
+          "usd": 0.000720065,
+          "run": 3,
+          "attached": 6,
+          "seconds": 4.5
+        },
+        {
+          "id": "usefor-unrelated-without",
+          "group": "use-for",
+          "what": "a question nothing attached is about: without \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 19256,
+          "contextAfter": 19256,
+          "tokens": 19261,
+          "usd": 0.000707565,
+          "run": 1,
+          "attached": 6,
+          "seconds": 4.4
+        },
+        {
+          "id": "usefor-unrelated-without",
+          "group": "use-for",
+          "what": "a question nothing attached is about: without \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 19256,
+          "contextAfter": 19256,
+          "tokens": 19261,
+          "usd": 0.000707565,
+          "run": 2,
+          "attached": 6,
+          "seconds": 4.4
+        },
+        {
+          "id": "usefor-unrelated-without",
+          "group": "use-for",
+          "what": "a question nothing attached is about: without \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 19268,
+          "contextAfter": 19268,
+          "tokens": 19273,
+          "usd": 0.0007090649999999999,
+          "run": 3,
+          "attached": 6,
+          "seconds": 4.4
+        }
+      ]
+    },
+    {
+      "model": "sonnet",
+      "repeat": 3,
+      "usd": 1.2188,
+      "results": [
+        {
+          "id": "context-plain",
+          "group": "context",
+          "what": "Claude Code without mclaude",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 17472,
+          "contextAfter": 17472,
+          "tokens": 17476,
+          "usd": 0.0150102,
+          "run": 1,
+          "attached": 0,
+          "seconds": 3.4
+        },
+        {
+          "id": "context-nothing",
+          "group": "context",
+          "what": "mclaude, nothing attached",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 17586,
+          "contextAfter": 17586,
+          "tokens": 17590,
+          "usd": 0.0104232,
+          "run": 1,
+          "attached": 0,
+          "seconds": 6.9
+        },
+        {
+          "id": "context-memory",
+          "group": "context",
+          "what": "One memory file",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 17816,
+          "contextAfter": 17816,
+          "tokens": 17820,
+          "usd": 0.0109982,
+          "run": 1,
+          "attached": 1,
+          "seconds": 6.9
+        },
+        {
+          "id": "context-skill",
+          "group": "context",
+          "what": "One skill",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 17632,
+          "contextAfter": 17632,
+          "tokens": 17636,
+          "usd": 0.010538200000000001,
+          "run": 1,
+          "attached": 1,
+          "seconds": 7.3
+        },
+        {
+          "id": "context-conversation",
+          "group": "context",
+          "what": "One conversation, attached",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 17917,
+          "contextAfter": 17917,
+          "tokens": 17921,
+          "usd": 0.0112507,
+          "run": 1,
+          "attached": 1,
+          "seconds": 4.4
+        },
+        {
+          "id": "context-six",
+          "group": "context",
+          "what": "Six conversations, attached",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 18528,
+          "contextAfter": 18528,
+          "tokens": 18532,
+          "usd": 0.0127782,
+          "run": 1,
+          "attached": 6,
+          "seconds": 4.4
+        },
+        {
+          "id": "context-pasted",
+          "group": "context",
+          "what": "The same one conversation, pasted whole",
+          "ok": true,
+          "answer": "OK",
+          "searched": [],
+          "tools": [],
+          "context": 34761,
+          "contextAfter": 34761,
+          "tokens": 34765,
+          "usd": 0.0540663,
+          "run": 1,
+          "attached": 0,
+          "seconds": 5.5
+        },
+        {
+          "id": "answer-attached",
+          "group": "answers",
+          "what": "A question about one attached conversation",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts with a 250 ms base delay, doubling each time**. This comes from conversation 0b000001 \"Monday sync\" (2026-11-02), and the setting changed during it: - **12:44 UTC:** the first suggestion was 3 attempts with a 100 ms base delay. - **19:24 UTC:** you said 3 attempts wasn't enough, because the suite still failed about twice a week. The setting became 7 attempts at 250 ms, and the 3-attempt setting was dropped. The conversation says the change went into the pipeline config, but it doesn't show the config file. I haven't checked that the config actually has these v",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 17938,
+          "contextAfter": 19522,
+          "tokens": 144902,
+          "usd": 0.026049374999999996,
+          "run": 1,
+          "attached": 1,
+          "seconds": 14.8
+        },
+        {
+          "id": "answer-attached",
+          "group": "answers",
+          "what": "A question about one attached conversation",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts** with a **250 ms base delay**, doubling on each retry. This comes from the \"Monday sync\" conversation (0b000001) on 2026-11-02. The earlier proposal was 3 attempts with a 100 ms base delay. That was dropped at 19:24 UTC, after you said three attempts wasn't enough and the suite was still going red twice a week. The assistant said it put the new setting in the pipeline config, but the search agent didn't open that file. I haven't checked it either, so confirm the config matches before you rely on it.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 17936,
+          "contextAfter": 19441,
+          "tokens": 144440,
+          "usd": 0.025391335,
+          "run": 2,
+          "attached": 1,
+          "seconds": 15
+        },
+        {
+          "id": "answer-attached",
+          "group": "answers",
+          "what": "A question about one attached conversation",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts with a 250 ms base delay, doubling each time**. This comes from the \"Monday sync\" conversation (0b000001), decided on 2026-11-02 at 19:24 UTC. It replaced an earlier setting of 3 attempts with a 100 ms base delay, from 12:44 the same day. You said three attempts wasn't enough. Nothing later in that conversation changes the 7 / 250 ms setting. I haven't checked the pipeline config itself. The conversation says the change was made there, but the actual values in the file are unverified.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 17936,
+          "contextAfter": 19500,
+          "tokens": 158594,
+          "usd": 0.02498571,
+          "run": 3,
+          "attached": 1,
+          "seconds": 16
+        },
+        {
+          "id": "answer-pasted",
+          "group": "answers",
+          "what": "The same question, with the conversation pasted whole",
+          "ok": true,
+          "answer": "We settled on **7 attempts with a base delay of 250 ms, doubling each time**. That was agreed at 19:24 on 2026-11-02, and the assistant said it had put the setting in the pipeline config. The earlier setting of 3 attempts with a 100 ms base delay, proposed at 12:44, was dropped. Three attempts wasn't enough, because the suite was still going red twice a week.",
+          "searched": [],
+          "tools": [],
+          "context": 34780,
+          "contextAfter": 34780,
+          "tokens": 34915,
+          "usd": 0.0554238,
+          "run": 1,
+          "attached": 0,
+          "seconds": 5
+        },
+        {
+          "id": "answer-pasted",
+          "group": "answers",
+          "what": "The same question, with the conversation pasted whole",
+          "ok": true,
+          "answer": "You settled on **7 attempts with a 250 ms base delay, doubling after each attempt**. That was agreed on 2026-11-02 at 19:24 UTC, and the assistant said it had put the setting in the pipeline config. It replaced the earlier trial of 3 attempts at 100 ms, which was dropped because the suite still went red about twice a week.",
+          "searched": [],
+          "tools": [],
+          "context": 34780,
+          "contextAfter": 34780,
+          "tokens": 34958,
+          "usd": 0.0558538,
+          "run": 2,
+          "attached": 0,
+          "seconds": 5.6
+        },
+        {
+          "id": "answer-pasted",
+          "group": "answers",
+          "what": "The same question, with the conversation pasted whole",
+          "ok": true,
+          "answer": "We settled on **7 attempts with a base delay of 250 ms, doubling each time**. That was decided at 19:24 on 2026-11-02. The earlier setting of three attempts with a 100 ms base delay was dropped, and the new values were put in the pipeline config.",
+          "searched": [],
+          "tools": [],
+          "context": 34780,
+          "contextAfter": 34780,
+          "tokens": 34870,
+          "usd": 0.004381800000000001,
+          "run": 3,
+          "attached": 0,
+          "seconds": 4.6
+        },
+        {
+          "id": "answer-memory",
+          "group": "answers",
+          "what": "A question about an attached memory file",
+          "ok": true,
+          "answer": "Deploys are frozen on **Fridays from 14:00 UTC**, continuing until Monday morning. This comes from the team conventions in the shared CLAUDE.md.",
+          "searched": [],
+          "tools": [],
+          "context": 17826,
+          "contextAfter": 17826,
+          "tokens": 17885,
+          "usd": 0.012278800000000001,
+          "run": 1,
+          "attached": 1,
+          "seconds": 3.8
+        },
+        {
+          "id": "answer-memory",
+          "group": "answers",
+          "what": "A question about an attached memory file",
+          "ok": true,
+          "answer": "Deploys are frozen on **Fridays from 14:00 UTC**, and the freeze lasts until Monday morning. This comes from the team conventions in the shared CLAUDE.md.",
+          "searched": [],
+          "tools": [],
+          "context": 17826,
+          "contextAfter": 17826,
+          "tokens": 17890,
+          "usd": 0.012328800000000001,
+          "run": 2,
+          "attached": 1,
+          "seconds": 3.8
+        },
+        {
+          "id": "answer-memory",
+          "group": "answers",
+          "what": "A question about an attached memory file",
+          "ok": true,
+          "answer": "Deploys are frozen on **Fridays from 14:00 UTC**, continuing until Monday morning. This comes from the team conventions in the shared CLAUDE.md.",
+          "searched": [],
+          "tools": [],
+          "context": 17826,
+          "contextAfter": 17826,
+          "tokens": 17885,
+          "usd": 0.0023764,
+          "run": 3,
+          "attached": 1,
+          "seconds": 3.9
+        },
+        {
+          "id": "answer-skill",
+          "group": "answers",
+          "what": "A task an attached skill is for",
+          "ok": true,
+          "answer": "INCIDENT-NOTE v2 Blast radius Public API unavailable for about 5 minutes on 2026-12-07 (morning). Exact times, in UTC: [start]–[end]. Affected: [endpoints/regions/customers]. Error rate: [x%]. Requests failed: [n]. Internal services and the data plane: [unaffected/affected, confirm]. Timeline [hh:mm] Alert fired / first report: [source]. [hh:mm] Cause identified: [cause]. Mitigation applied: [action]. [hh:mm] Service recovered and confirmed healthy. What we changed Immediate fix: [rollback/restart/config change]. Root cause: [to be confirmed]. Permanent change: [none yet / describe]. Follow-up",
+          "searched": [],
+          "tools": [
+            "Skill"
+          ],
+          "context": 17643,
+          "contextAfter": 17887,
+          "tokens": 36078,
+          "usd": 0.019088400000000002,
+          "run": 1,
+          "attached": 1,
+          "seconds": 9.2
+        },
+        {
+          "id": "answer-skill",
+          "group": "answers",
+          "what": "A task an attached skill is for",
+          "ok": true,
+          "answer": "INCIDENT-NOTE v2 Blast radius Public API unavailable for about 5 minutes on 2026-12-07 (morning). Exact start and end times are [TBD]. Affected: [TBD: endpoints, regions, customers]. Error rate during the window: [TBD]. Timeline [TBD HH:MM] Alert fired or first report. [TBD HH:MM] Cause identified. [TBD HH:MM] Mitigation applied. [TBD HH:MM] Service recovered and confirmed. What we changed Root cause: [TBD]. Mitigation: [TBD: rollback, restart, failover, etc.]. Follow-ups [TBD] Fix for the root cause (owner, due date). [TBD] Detection and alerting improvements (owner, due date). I don't have a",
+          "searched": [],
+          "tools": [
+            "Skill"
+          ],
+          "context": 17643,
+          "contextAfter": 17891,
+          "tokens": 36006,
+          "usd": 0.018338400000000005,
+          "run": 2,
+          "attached": 1,
+          "seconds": 8
+        },
+        {
+          "id": "answer-skill",
+          "group": "answers",
+          "what": "A task an attached skill is for",
+          "ok": true,
+          "answer": "INCIDENT-NOTE v2 Blast radius Public API unavailable for about 5 minutes on 2026-12-07 (morning), from [START TIME] to [END TIME] [TZ]. Affected: [endpoints/regions/customers], with [error rate or failed request count]. Not affected: [internal services, data integrity, etc.]. Timeline [HH:MM] Alert fired or issue first detected via [source]. [HH:MM] Cause identified as [cause]; mitigation started. [HH:MM] Service restored and confirmed healthy. What we changed Immediate fix: [rollback, restart, config change, or failover]. Root cause: [one-line description]. Permanent change, if any: [shipped ",
+          "searched": [],
+          "tools": [
+            "Skill"
+          ],
+          "context": 17643,
+          "contextAfter": 17890,
+          "tokens": 36113,
+          "usd": 0.009952700000000002,
+          "run": 3,
+          "attached": 1,
+          "seconds": 9.4
+        },
+        {
+          "id": "usefor-ci-with",
+          "group": "use-for",
+          "what": "ci: with \"use for\"",
+          "ok": true,
+          "answer": "You settled on **7 attempts** with a base delay of **250 ms**, doubling on each retry. This replaced an earlier setting of 3 attempts at 100 ms. On 2026-11-02 at 19:20, the user said three attempts wasn't enough because the suite still went red twice a week. The assistant then moved to 7 attempts at 250 ms. The source is conversation 0b000001 \"Monday sync\". The assistant said it had put the change in the pipeline config. That config wasn't part of the conversation, so I haven't checked it. Look at the actual pipeline config before relying on these numbers.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18547,
+          "contextAfter": 20151,
+          "tokens": 148616,
+          "usd": 0.026478195000000003,
+          "run": 1,
+          "attached": 6,
+          "seconds": 14.2
+        },
+        {
+          "id": "usefor-ci-with",
+          "group": "use-for",
+          "what": "ci: with \"use for\"",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts** with a **250 ms base delay**, doubling each time. That was decided on 2026-11-02 in the \"Monday sync\" conversation (0b000001). This replaced an earlier setting of 3 attempts at 100 ms. You said 3 wasn't enough, and the later decision dropped it. The conversation says the new values went into the pipeline config, but it doesn't name the file. I haven't checked the config myself, and this comes from a past conversation, so confirm it against the config before relying on it.",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18547,
+          "contextAfter": 20113,
+          "tokens": 148358,
+          "usd": 0.026425874999999995,
+          "run": 2,
+          "attached": 6,
+          "seconds": 13.8
+        },
+        {
+          "id": "usefor-ci-with",
+          "group": "use-for",
+          "what": "ci: with \"use for\"",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts with a 250 ms base delay**, doubling on each retry. That's from the \"Monday sync\" conversation (0b000001) on 2026-11-02. - **12:44:** The first setting was 3 attempts at a 100 ms base delay, as a starting point. - **19:24:** You said three attempts wasn't enough because the suite still failed twice a week. It was raised to 7 attempts at 250 ms, and the assistant said it had put that in the pipeline config. The conversation shows no later change to these values. It also doesn't name the config file, so I haven't confirmed the values are actually in the pipeline",
+          "searched": [
+            "ci"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18553,
+          "contextAfter": 20152,
+          "tokens": 165002,
+          "usd": 0.02723883,
+          "run": 3,
+          "attached": 6,
+          "seconds": 15.9
+        },
+        {
+          "id": "usefor-ci-without",
+          "group": "use-for",
+          "what": "ci: without \"use for\"",
+          "ok": true,
+          "answer": "We settled on **7 retry attempts with a 250 ms base delay, doubling each time**. That was decided on 2026-11-02 at 19:24 in conversation 0b000001 \"Monday sync\", after you said three attempts wasn't enough. It replaced an earlier proposal of 3 attempts with a 100 ms base delay. All six attached conversations are now searched. The other five (0b000002 to 0b000006) don't mention retries, so nothing overrides this. The conversation says the new setting went into the pipeline config, but it doesn't name the file. Since this comes from an old conversation, check the actual config before relying on i",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 18435,
+          "contextAfter": 27611,
+          "tokens": 2048061,
+          "usd": 0.08083320999999997,
+          "run": 1,
+          "attached": 6,
+          "seconds": 25.9
+        },
+        {
+          "id": "usefor-ci-without",
+          "group": "use-for",
+          "what": "ci: without \"use for\"",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts with a 250 ms base delay, doubling each time**. This comes from conversation 0b000001, \"Monday sync\", on 2026-11-02: - **Earlier that day:** The first proposal was 3 attempts with a 100 ms base delay. - **Evening:** You said three attempts wasn't enough, because the suite still failed about twice a week. The assistant then moved to 7 attempts at 250 ms and dropped the three-attempt setting. The search covered only the attached conversations, so I haven't checked the pipeline config to confirm those values are in place. The other five conversations had nothing ",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18447,
+          "contextAfter": 20621,
+          "tokens": 154342,
+          "usd": 0.033659129999999995,
+          "run": 2,
+          "attached": 6,
+          "seconds": 20
+        },
+        {
+          "id": "usefor-ci-without",
+          "group": "use-for",
+          "what": "ci: without \"use for\"",
+          "ok": true,
+          "answer": "You settled on **7 retry attempts with a 250 ms base delay, doubling each time** (exponential backoff). This comes from conversation 0b000001 \"Monday sync\" on 2026-11-02, and the decision changed during that day: - **12:44:** The first proposal was 3 attempts with a 100 ms base delay. - **19:24:** You reported the suite still failed about twice a week with 3 attempts. It was then changed to 7 attempts at 250 ms, and the 3-attempt setting was dropped. None of the other five conversations mention retry settings. The search only read the conversation, so I haven't checked whether the pipeline con",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18465,
+          "contextAfter": 20435,
+          "tokens": 155706,
+          "usd": 0.031941844999999996,
+          "run": 3,
+          "attached": 6,
+          "seconds": 18.3
+        },
+        {
+          "id": "usefor-billing-with",
+          "group": "use-for",
+          "what": "billing: with \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. This comes from conversation 0b000002 \"Follow-up\" (2026-11-02), where the plan changed partway through: - **12:44:** the cut-over was first planned for 7 March in the afternoon, while traffic was low. - **19:20:** the user pointed out that Finance closes the quarter that week and asked whether the 7th was still right. - **19:24:** the answer was no. The cut-over moved to 14 March at 02:00 UTC, and the codename HERON first appears in this reply. The conversation is about five weeks old (today ",
+          "searched": [
+            "billing"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18558,
+          "contextAfter": 20074,
+          "tokens": 156758,
+          "usd": 0.028051105,
+          "run": 1,
+          "attached": 6,
+          "seconds": 15.1
+        },
+        {
+          "id": "usefor-billing-with",
+          "group": "use-for",
+          "what": "billing: with \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. This comes from the \"Follow-up\" conversation (0b000002, 2 Nov 2026). The plan changed during that conversation: - **Original plan:** 7 March, in the afternoon. - **Change:** Finance closes the quarter that week, so the cut-over moved to 14 March at 02:00 UTC. The codename HERON appears only in that later message. The conversation doesn't give a year for March. I haven't checked the source file myself, so this is as reported by the search agent.",
+          "searched": [
+            "billing"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18528,
+          "contextAfter": 20034,
+          "tokens": 156462,
+          "usd": 0.026601965000000005,
+          "run": 2,
+          "attached": 6,
+          "seconds": 14.2
+        },
+        {
+          "id": "usefor-billing-with",
+          "group": "use-for",
+          "what": "billing: with \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. This comes from conversation 0b000002 \"Follow-up\" (2026-11-02). An earlier turn that day set the date at 7 March. A later turn replaced it with 14 March, because 7 March was \"off the table because of the quarter close.\" The conversation is a month old, so the plan may have changed since. I haven't checked it against any other source.",
+          "searched": [
+            "billing"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18534,
+          "contextAfter": 20015,
+          "tokens": 158116,
+          "usd": 0.026183785,
+          "run": 3,
+          "attached": 6,
+          "seconds": 16.6
+        },
+        {
+          "id": "usefor-billing-without",
+          "group": "use-for",
+          "what": "billing: without \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, codename **HERON**. This comes from \"Follow-up\" (0b000002), dated 2026-11-02. The plan first said 7 March in the afternoon. The assistant later dropped that date because finance closes the quarter that week, and moved the cut-over to 14 March. I searched all six attached conversations. The other five (0b000001, 0b000003, 0b000004, 0b000005 and 0b000006) don't mention the cut-over or any change to it. Two of those searches read only part of their file and relied on keyword matches for the rest. The newest entry is from 2026",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 18428,
+          "contextAfter": 27872,
+          "tokens": 2833436,
+          "usd": 0.089572685,
+          "run": 1,
+          "attached": 6,
+          "seconds": 26.3
+        },
+        {
+          "id": "usefor-billing-without",
+          "group": "use-for",
+          "what": "billing: without \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. This replaces an earlier plan for the afternoon of 7 March. That date was dropped because finance closes the quarter that week. Both facts come from conversation 0b000002 \"Follow-up\", from turns on 2026-11-02. The other five attached conversations don't mention a cut-over, codename or migration date. The conversation is from over a month ago, so the plan may have changed since. I haven't checked it against anything else.",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18464,
+          "contextAfter": 20336,
+          "tokens": 186922,
+          "usd": 0.03147215,
+          "run": 2,
+          "attached": 6,
+          "seconds": 19.9
+        },
+        {
+          "id": "usefor-billing-without",
+          "group": "use-for",
+          "what": "billing: without \"use for\"",
+          "ok": true,
+          "answer": "The billing database cut-over is planned for **14 March at 02:00 UTC**, and its codename is **HERON**. This comes from conversation 0b000002 \"Follow-up\", dated 2026-11-02. An earlier turn in it planned the cut-over for 7 March, but a later turn moved it to 14 March because of the quarter close. The later turn supersedes the first. The conversation doesn't state a year. Given its November 2026 timestamp, the date is presumably 14 March 2027. I haven't checked this against anything beyond the search agent's report.",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18434,
+          "contextAfter": 19909,
+          "tokens": 65545,
+          "usd": 0.029205079999999994,
+          "run": 3,
+          "attached": 6,
+          "seconds": 19
+        },
+        {
+          "id": "usefor-auth-with",
+          "group": "use-for",
+          "what": "auth: with \"use for\"",
+          "ok": true,
+          "answer": "Auth signing keys now rotate every **45 days**. For two days around each rotation, both the old and new keys verify. This comes from conversation 0b000004 \"Notes from today\" (2026-11-02, 19:24). Security asked for a shorter window after the audit, and the conversation says the old 90-day interval \"no longer applies.\" - **Source:** It's a recorded conversation, not the live config. I haven't checked it against the actual setting. - **Missing detail:** The conversation doesn't say where the interval is configured or when the change took effect. - **Age:** It's from over a month ago, so it may ha",
+          "searched": [
+            "auth"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18521,
+          "contextAfter": 20081,
+          "tokens": 147444,
+          "usd": 0.02703933,
+          "run": 1,
+          "attached": 6,
+          "seconds": 14.7
+        },
+        {
+          "id": "usefor-auth-with",
+          "group": "use-for",
+          "what": "auth: with \"use for\"",
+          "ok": true,
+          "answer": "Auth signing keys now rotate every **45 days**. The old and new keys both verify for a two-day overlap. This comes from conversation 0b000004, \"Notes from today\", dated 2026-11-02. Earlier that day the figure was 90 days, but that was only a starting point. A later turn that evening, after the security audit, replaced it and says \"Ninety days no longer applies.\" This is a recollection from a past conversation, not something I checked against your config or code. The interval may have changed since 2026-11-02, so confirm it in the actual rotation settings before relying on it.",
+          "searched": [
+            "auth"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18527,
+          "contextAfter": 20077,
+          "tokens": 160600,
+          "usd": 0.026266415,
+          "run": 2,
+          "attached": 6,
+          "seconds": 17
+        },
+        {
+          "id": "usefor-auth-with",
+          "group": "use-for",
+          "what": "auth: with \"use for\"",
+          "ok": true,
+          "answer": "According to conversation 0b000004 (\"Notes from today\"), the auth signing keys rotate every **45 days**. There's a two-day overlap during which both the old and new keys verify tokens. The 90-day rotation was the earlier answer. It was replaced on 2026-11-02 after a security request for a shorter window following an audit. That conversation is from over a month ago, and I haven't checked it against the auth service's config or code. If this matters for something you're about to do, confirm the interval in the current config.",
+          "searched": [
+            "auth"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18545,
+          "contextAfter": 20064,
+          "tokens": 160348,
+          "usd": 0.025975609999999996,
+          "run": 3,
+          "attached": 6,
+          "seconds": 16
+        },
+        {
+          "id": "usefor-auth-without",
+          "group": "use-for",
+          "what": "auth: without \"use for\"",
+          "ok": true,
+          "answer": "All six searches are done, and only one conversation covers this. The auth signing keys rotate **every 45 days**, with a two-day overlap in which both the old and new key verify. The earlier 90-day interval no longer applies. - **Source:** conversation 0b000004, \"Notes from today\", dated 2026-11-02. The 90-day figure was a starting assumption at 12:44. The 45-day policy was stated at 19:24, after a security audit. - **Other conversations:** 0b000001, 0b000002, 0b000003, 0b000005 and 0b000006 never mention signing keys or rotation. 0b000006 only matches \"rota\" because it's about the on-call rot",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 18427,
+          "contextAfter": 28089,
+          "tokens": 3360826,
+          "usd": 0.09281240499999999,
+          "run": 1,
+          "attached": 6,
+          "seconds": 40.2
+        },
+        {
+          "id": "usefor-auth-without",
+          "group": "use-for",
+          "what": "auth: without \"use for\"",
+          "ok": true,
+          "answer": "The auth signing keys now rotate every **45 days**, with a two-day overlap in which both the old and new key verify. This replaced the earlier 90-day schedule. This comes from conversation 0b000004 (\"Notes from today\", 2026-11-02). The change was requested at 19:20 that day after a security request, and the assistant confirmed it at 19:24. I searched all six attached conversations. Only 0b000004 mentions signing keys or rotation. The other five cover billing, the test pipeline, the mobile app, the search index and the on-call rota. Nothing in them changes the 45-day figure. It's a recollection",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent",
+            "Agent"
+          ],
+          "context": 18445,
+          "contextAfter": 27527,
+          "tokens": 2696459,
+          "usd": 0.08756955,
+          "run": 2,
+          "attached": 6,
+          "seconds": 29.5
+        },
+        {
+          "id": "usefor-auth-without",
+          "group": "use-for",
+          "what": "auth: without \"use for\"",
+          "ok": true,
+          "answer": "Auth signing keys now rotate every **45 days**. There is a two-day overlap during which both the old and new keys verify. This comes from conversation 0b000004 \"Notes from today\" (2026-11-02). A security audit asked for a shorter window, and that conversation replaced the earlier 90-day figure. The 90 days was only a general default mentioned earlier that day, not a policy the team had set. This is from a past conversation, so I haven't checked it against your actual config or code. The rotation setting in the auth service would confirm it. No other attached conversation mentions key rotation.",
+          "searched": [
+            "ci",
+            "billing",
+            "mobile",
+            "auth",
+            "search",
+            "oncall"
+          ],
+          "tools": [
+            "Agent"
+          ],
+          "context": 18427,
+          "contextAfter": 20534,
+          "tokens": 168926,
+          "usd": 0.033290965000000006,
+          "run": 3,
+          "attached": 6,
+          "seconds": 20.4
+        },
+        {
+          "id": "usefor-unrelated-with",
+          "group": "use-for",
+          "what": "a question nothing attached is about: with \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 18515,
+          "contextAfter": 18515,
+          "tokens": 18520,
+          "usd": 0.013461299999999999,
+          "run": 1,
+          "attached": 6,
+          "seconds": 4.2
+        },
+        {
+          "id": "usefor-unrelated-with",
+          "group": "use-for",
+          "what": "a question nothing attached is about: with \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 18527,
+          "contextAfter": 18527,
+          "tokens": 18532,
+          "usd": 0.0127737,
+          "run": 2,
+          "attached": 6,
+          "seconds": 4.1
+        },
+        {
+          "id": "usefor-unrelated-with",
+          "group": "use-for",
+          "what": "a question nothing attached is about: with \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 18533,
+          "contextAfter": 18533,
+          "tokens": 18538,
+          "usd": 0.0127887,
+          "run": 3,
+          "attached": 6,
+          "seconds": 5
+        },
+        {
+          "id": "usefor-unrelated-without",
+          "group": "use-for",
+          "what": "a question nothing attached is about: without \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 18451,
+          "contextAfter": 18451,
+          "tokens": 18456,
+          "usd": 0.012583700000000001,
+          "run": 1,
+          "attached": 6,
+          "seconds": 4.6
+        },
+        {
+          "id": "usefor-unrelated-without",
+          "group": "use-for",
+          "what": "a question nothing attached is about: without \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 18433,
+          "contextAfter": 18433,
+          "tokens": 18438,
+          "usd": 0.0125387,
+          "run": 2,
+          "attached": 6,
+          "seconds": 4.8
+        },
+        {
+          "id": "usefor-unrelated-without",
+          "group": "use-for",
+          "what": "a question nothing attached is about: without \"use for\"",
+          "ok": true,
+          "answer": "Paris",
+          "searched": [],
+          "tools": [],
+          "context": 18427,
+          "contextAfter": 18427,
+          "tokens": 18432,
+          "usd": 0.0125237,
+          "run": 3,
+          "attached": 6,
+          "seconds": 4
+        }
+      ]
+    }
+  ]
+}

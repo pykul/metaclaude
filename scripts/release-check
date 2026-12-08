@@ -1,0 +1,82 @@
+#!/bin/sh
+# The checks to run when Claude Code releases a new version.
+#
+# mclaude leans on Claude Code's command line, its hooks, its mods API and
+# the format of its transcripts. This script runs what can be checked
+# without a login and without a model request, against a throwaway config
+# folder under .dev/. It never touches a real instance.
+#
+# usage: scripts/release-check
+
+set -u
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+CONFIG="$ROOT/.dev/instances/release-check"
+HOME_DIR="$ROOT/.dev/home"
+mkdir -p "$CONFIG" "$HOME_DIR"
+failed=0
+
+claude_clean() {
+  env -i HOME="$HOME_DIR" PATH="$PATH" TERM="${TERM:-xterm-256color}" CLAUDE_CONFIG_DIR="$CONFIG" claude "$@"
+}
+step() { printf '\n== %s ==\n' "$1"; }
+fail() { echo "FAILED: $1"; failed=1; }
+
+step "versions"
+echo "Claude Code $(claude_clean --version 2>/dev/null)"
+echo "minimum that mclaude supports: $(sed -n "s/^export const MIN_CLAUDE_VERSION = '\(.*\)'/\1/p" "$ROOT/src/names.ts")"
+
+step "claude commands that mclaude does not know yet"
+# Each word here is taken for a prompt or an instance name until src/claude.ts lists it.
+known=$(sed -n "/CLAUDE_SUBCOMMANDS/,/^])/s/^  '\([a-z-]*\)',$/\1/p" "$ROOT/src/claude.ts")
+listed=$(claude_clean --help 2>/dev/null | sed -n '/^Commands:/,$p' | sed -n 's/^  \([a-z][a-z|-]*\).*/\1/p' | tr '|' '\n')
+missing=""
+for word in $listed; do
+  echo "$known" | grep -qx "$word" || missing="$missing $word"
+done
+if [ -n "$missing" ]; then fail "add to CLAUDE_SUBCOMMANDS in src/claude.ts:$missing"; else echo "none"; fi
+
+step "flags mclaude passes still exist"
+help=$(claude_clean --help 2>/dev/null)
+for flag in --plugin-dir --session-id --settings --resume --model --system-prompt --tools --no-session-persistence --safe-mode; do
+  echo "$help" | grep -q -- "$flag" || fail "claude --help no longer lists $flag"
+done
+echo "checked. --append-system-prompt-file and --init-only are not in --help: see docs/design/tech-notes.md."
+
+step "background sessions: the list, and the switch for one session"
+# src/launch/background.ts reads this list to learn whether a session outlived
+# its terminal, and src/launch/plan.ts sets the switch for incognito sessions.
+case "$(claude_clean agents --json --all 2>/dev/null)" in
+  "["*) echo "claude agents --json --all prints a list" ;;
+  *) fail "claude agents --json --all no longer prints a JSON array" ;;
+esac
+if env -i HOME="$HOME_DIR" PATH="$PATH" CLAUDE_CONFIG_DIR="$CONFIG" CLAUDE_CODE_DISABLE_AGENT_VIEW=1 claude agents --json >/dev/null 2>&1; then
+  fail "CLAUDE_CODE_DISABLE_AGENT_VIEW=1 no longer switches agent view off"
+else
+  echo "CLAUDE_CODE_DISABLE_AGENT_VIEW=1 switches it off"
+fi
+
+step "the plugin validates"
+claude_clean plugin validate "$ROOT/plugin" 2>&1 | tail -n 1 | grep -q "Validation passed" || fail "claude plugin validate plugin"
+
+step "the mod's tests"
+(cd "$ROOT/plugin" && claude_clean plugin test 2>&1 | tail -n 4) || fail "claude plugin test"
+
+step "the launcher's checks"
+(cd "$ROOT" && bun run check 2>&1 | tail -n 4) || fail "bun run check"
+
+step "by hand"
+cat <<'NOTES'
+- Record one short session in a dev instance and run the transcript tests
+  against it: new entry types should be skipped, and names, dates and the
+  working folder should still be read. See test/fixtures/README.md.
+- Start one session through mclaude and look at the row under the prompt
+  and the /mclaude pane.
+- In that session say something, then /bg: mclaude says that the session is
+  running in the background, `mclaude <instance> attach <id>` opens it, and
+  `ls <mclaude folder>/run` still holds its folder. `mclaude <instance> rm
+  <id>` ends it. In an incognito session /bg is an unknown command.
+- Compare the dialog colors in src/ui/theme.ts with Claude Code's own.
+NOTES
+
+if [ "$failed" -ne 0 ]; then echo; echo "Some checks failed."; exit 1; fi
+echo; echo "All automatic checks passed."

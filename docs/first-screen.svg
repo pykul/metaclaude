@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="558" viewBox="0 0 720 558" role="img" aria-label="The first screen of Metaclaude: two instances to choose from, work and personal, each with its login and its folder, then the library with one item pinned for every session, and the rows that add and find instances.">
+<title>The first screen of Metaclaude: two instances to choose from, work and personal, each with its login and its folder, then the library with one item pinned for every session, and the rows that add and find instances.</title>
+<rect width="100%" height="100%" fill="#1b1b1f"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">
+<rect x="15.7" y="8.5" width="8.1" height="17.2" fill="rgb(255,154,77)"/>
+<rect x="23.5" y="8.5" width="4.2" height="8.8" fill="rgb(255,154,77)"/>
+<rect x="23.5" y="16.9" width="8.1" height="8.8" fill="rgb(255,154,77)"/>
+<rect x="43.0" y="8.5" width="4.2" height="8.8" fill="rgb(255,154,77)"/>
+<rect x="39.1" y="16.9" width="8.1" height="8.8" fill="rgb(255,154,77)"/>
+<rect x="47.0" y="8.5" width="8.1" height="17.2" fill="rgb(255,154,77)"/>
+<text x="78.3" y="20.97" textLength="78.3" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">Metaclaude</text>
+<text x="164.3" y="20.97" textLength="39.1" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">0.3.0</text>
+<rect x="15.7" y="25.4" width="8.1" height="17.2" fill="rgb(244,99,143)"/>
+<rect x="23.5" y="25.4" width="8.1" height="8.8" fill="rgb(244,99,143)"/>
+<rect x="27.4" y="33.8" width="4.2" height="8.8" fill="rgb(244,99,143)"/>
+<rect x="31.3" y="25.4" width="8.1" height="17.2" fill="rgb(244,99,143)"/>
+<rect x="39.1" y="25.4" width="8.1" height="8.8" fill="rgb(244,99,143)"/>
+<rect x="39.1" y="33.8" width="4.2" height="8.8" fill="rgb(244,99,143)"/>
+<rect x="47.0" y="25.4" width="8.1" height="17.2" fill="rgb(244,99,143)"/>
+<text x="78.3" y="37.88" textLength="313.0" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">Short sessions, all the context you need</text>
+<rect x="15.7" y="42.3" width="8.1" height="17.2" fill="rgb(160,107,255)"/>
+<rect x="31.3" y="42.3" width="8.1" height="8.8" fill="rgb(160,107,255)"/>
+<rect x="47.0" y="42.3" width="8.1" height="17.2" fill="rgb(160,107,255)"/>
+<text x="78.3" y="54.79" textLength="148.7" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">Claude Code 2.1.339</text>
+<rect x="7.8" y="76.1" width="704.6" height="2.0" fill="#e4e4e7"/>
+<text x="23.5" y="105.51" textLength="140.9" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">Choose an instance</text>
+<text x="23.5" y="122.42" textLength="587.0" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">Enter opens it: new session, resume, incognito, settings. ✔ is the default.</text>
+<text x="23.5" y="156.24" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(177,185,249)">❯</text>
+<text x="39.1" y="156.24" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">1</text>
+<text x="62.6" y="156.24" textLength="31.3" lengthAdjust="spacingAndGlyphs" fill="rgb(177,185,249)" font-weight="700">work</text>
+<text x="101.7" y="156.24" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(78,186,101)">✔</text>
+<text x="164.3" y="156.24" textLength="117.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">claude.ai login</text>
+<text x="305.2" y="156.24" textLength="109.6" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">~/.claude-work</text>
+<text x="469.6" y="156.24" textLength="101.7" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">--model haiku</text>
+<text x="39.1" y="173.15" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">2</text>
+<text x="62.6" y="173.15" textLength="62.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">personal</text>
+<text x="164.3" y="173.15" textLength="117.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">claude.ai login</text>
+<text x="305.2" y="173.15" textLength="140.9" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">~/.claude-personal</text>
+<text x="23.5" y="206.97" textLength="54.8" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">Library</text>
+<text x="101.7" y="206.97" textLength="203.5" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">1 pinned for every session</text>
+<text x="39.1" y="223.88" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">l</text>
+<text x="62.6" y="223.88" textLength="125.2" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Open the library</text>
+<text x="211.3" y="223.88" textLength="391.3" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">memory, skills and conversations of every instance</text>
+<text x="39.1" y="240.79" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">p</text>
+<text x="62.6" y="240.79" textLength="86.1" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Pin an item</text>
+<text x="211.3" y="240.79" textLength="328.7" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">choose what every session gets from now on</text>
+<text x="23.5" y="274.6" textLength="70.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">Instances</text>
+<text x="39.1" y="291.51" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">n</text>
+<text x="62.6" y="291.51" textLength="93.9" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">New instance</text>
+<text x="211.3" y="291.51" textLength="407.0" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">create one, or add one you already use by its folder</text>
+<text x="39.1" y="308.42" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">f</text>
+<text x="62.6" y="308.42" textLength="109.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Find instances</text>
+<text x="211.3" y="308.42" textLength="367.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">add Claude Code folders already on this machine</text>
+<text x="39.1" y="325.33" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">s</text>
+<text x="62.6" y="325.33" textLength="54.8" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Sharing</text>
+<text x="211.3" y="325.33" textLength="344.3" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">choose which instances share with each other</text>
+<text x="23.5" y="528.24" textLength="15.7" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">↑↓</text>
+<text x="47.0" y="528.24" textLength="31.3" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">move</text>
+<text x="86.1" y="528.24" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">·</text>
+<text x="101.7" y="528.24" textLength="93.9" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">Enter or 1-2</text>
+<text x="203.5" y="528.24" textLength="125.2" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">open an instance</text>
+<text x="336.5" y="528.24" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">·</text>
+<text x="352.2" y="528.24" textLength="62.6" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">a letter</text>
+<text x="422.6" y="528.24" textLength="101.7" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">opens its row</text>
+<text x="532.2" y="528.24" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">·</text>
+<text x="547.8" y="528.24" textLength="23.5" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">Esc</text>
+<text x="579.1" y="528.24" textLength="31.3" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">quit</text>
+</g>
+</svg>

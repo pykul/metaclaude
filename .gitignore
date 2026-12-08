@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Throwaway Claude Code config folders and scratch space used in development
+.dev/
+tmp/
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Personal Claude Code settings and instructions for this repo
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Files Claude Code generates inside a plugin folder it loads
+plugin/.claude-plugin/types/
+plugin/tsconfig.json

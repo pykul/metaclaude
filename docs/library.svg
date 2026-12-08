@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="935" height="548" viewBox="0 0 935 548" role="img" aria-label="The Metaclaude library: a tree of instances with their memory files, skills and conversations">
+<title>The Metaclaude library: a tree of instances with their memory files, skills and conversations</title>
+<rect width="100%" height="100%" rx="10" fill="#1b1b1f"/>
+<circle cx="20" cy="18" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18" r="5.5" fill="#febc2e"/><circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<text x="22.4" y="54" textLength="151.2" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">Metaclaude library</text>
+<text x="182.0" y="54" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">· personal</text>
+<text x="308.0" y="54" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#d77757">●</text>
+<text x="324.8" y="54" textLength="201.6" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">pinned for every session</text>
+<text x="551.6" y="54" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#5fd7ff">○</text>
+<text x="568.4" y="54" textLength="142.8" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">this session only</text>
+<text x="22.4" y="73" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">Search</text>
+<text x="89.6" y="73" textLength="579.6" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">Type to search names and contents of memory, skills and conversations</text>
+<rect x="14.0" y="86.9" width="907.5" height="1.4" fill="#8b8b94"/>
+<text x="30.8" y="111" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▾</text>
+<text x="47.6" y="111" textLength="201.6" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">Attached to this session</text>
+<text x="266.0" y="111" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">2</text>
+<text x="47.6" y="130" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#d77757">●</text>
+<text x="64.4" y="130" textLength="243.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">CLAUDE.md (user instructions)</text>
+<text x="324.8" y="130" textLength="109.2" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">work · 1.8 KB</text>
+<text x="47.6" y="149" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#5fd7ff">○</text>
+<text x="64.4" y="149" textLength="403.2" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">3f2a91c4 Nightly import job fails on empty files</text>
+<text x="484.4" y="149" textLength="109.2" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">work · 412 KB</text>
+<text x="30.8" y="168" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▸</text>
+<text x="47.6" y="168" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#5fd7ff" font-weight="700">personal</text>
+<text x="131.6" y="168" textLength="193.2" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">this session's instance</text>
+<text x="30.8" y="187" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▾</text>
+<text x="47.6" y="187" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#5fd7ff" font-weight="700">work</text>
+<text x="47.6" y="206" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▸</text>
+<text x="64.4" y="206" textLength="100.8" lengthAdjust="spacingAndGlyphs" fill="#ffc107" font-weight="700">Memory files</text>
+<text x="182.0" y="206" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">31</text>
+<text x="47.6" y="225" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▾</text>
+<text x="64.4" y="225" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#4eba65" font-weight="700">Skills</text>
+<text x="131.6" y="225" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">6</text>
+<text x="81.2" y="244" textLength="512.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">release-notes: Writes release notes from merged pull requests</text>
+<text x="610.4" y="244" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">2.1 KB · 2026-11-20</text>
+<text x="64.4" y="263" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#5fd7ff">… 5 more</text>
+<text x="148.4" y="263" textLength="462.0" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">Enter shows the next ones. Typing searches all of them.</text>
+<text x="47.6" y="282" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▾</text>
+<text x="64.4" y="282" textLength="109.2" lengthAdjust="spacingAndGlyphs" fill="#7aa2f7" font-weight="700">Conversations</text>
+<text x="190.4" y="282" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">620</text>
+<text x="64.4" y="301" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▸</text>
+<text x="81.2" y="301" textLength="218.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Recent, from every project</text>
+<text x="316.4" y="301" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">20</text>
+<text x="64.4" y="320" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▸</text>
+<text x="81.2" y="320" textLength="184.8" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">~/work/billing-service</text>
+<text x="282.8" y="320" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">148</text>
+<text x="64.4" y="339" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▾</text>
+<text x="81.2" y="339" textLength="126.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">~/work/importer</text>
+<text x="224.0" y="339" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">96</text>
+<rect x="14.0" y="344" width="16.8" height="19" fill="#d77757"/>
+<text x="14.0" y="358" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#1b1b1f" font-weight="700">❯</text>
+<rect x="30.8" y="344" width="50.4" height="19" fill="#e4e4e7"/>
+<rect x="81.2" y="344" width="16.8" height="19" fill="#5fd7ff"/>
+<text x="81.2" y="358" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#1b1b1f">○</text>
+<rect x="98.0" y="344" width="403.2" height="19" fill="#e4e4e7"/>
+<text x="98.0" y="358" textLength="403.2" lengthAdjust="spacingAndGlyphs" fill="#1b1b1f" font-weight="700">3f2a91c4 Nightly import job fails on empty files</text>
+<rect x="501.2" y="344" width="16.8" height="19" fill="#e4e4e7"/>
+<rect x="518.0" y="344" width="159.6" height="19" fill="#e4e4e7"/>
+<text x="518.0" y="358" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="#1b1b1f">412 KB · 2026-11-20</text>
+<rect x="677.6" y="344" width="243.6" height="19" fill="#e4e4e7"/>
+<text x="98.0" y="377" textLength="378.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">8c1d0b7e Move the importer to streaming reads</text>
+<text x="492.8" y="377" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">1.1 MB · 2026-11-18</text>
+<text x="98.0" y="396" textLength="336.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">51aa9e02 Why is the staging import slow?</text>
+<text x="450.8" y="396" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#ffc107">⚠</text>
+<text x="476.0" y="396" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">238 KB · 2026-11-12</text>
+<text x="81.2" y="415" textLength="75.6" lengthAdjust="spacingAndGlyphs" fill="#5fd7ff">… 93 more</text>
+<text x="173.6" y="415" textLength="462.0" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">Enter shows the next ones. Typing searches all of them.</text>
+<text x="64.4" y="434" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▸</text>
+<text x="81.2" y="434" textLength="142.8" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">~/work/mobile-app</text>
+<text x="240.8" y="434" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">61</text>
+<text x="47.6" y="453" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">▸</text>
+<text x="64.4" y="453" textLength="75.6" lengthAdjust="spacingAndGlyphs" fill="#d183e8" font-weight="700">Summaries</text>
+<text x="156.8" y="453" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">4</text>
+<text x="22.4" y="510" textLength="537.6" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">work/conversation/3f2a91c4 · use for: how the importer was fixed</text>
+<text x="22.4" y="529" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">↑↓</text>
+<text x="47.6" y="529" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">move</text>
+<text x="89.6" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">·</text>
+<text x="106.4" y="529" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">Enter</text>
+<text x="156.8" y="529" textLength="58.8" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">actions</text>
+<text x="224.0" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">·</text>
+<text x="240.8" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">→</text>
+<text x="257.6" y="529" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">read</text>
+<text x="299.6" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">·</text>
+<text x="316.4" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">←</text>
+<text x="333.2" y="529" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">back</text>
+<text x="375.2" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">·</text>
+<text x="392.0" y="529" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">type</text>
+<text x="434.0" y="529" textLength="75.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">to search</text>
+<text x="518.0" y="529" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b8b94">·</text>
+<text x="534.8" y="529" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#d77757" font-weight="700">Esc</text>
+<text x="568.4" y="529" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">close</text>
+</g>
+</svg>

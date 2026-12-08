@@ -1,0 +1,59 @@
+# Builds the single mclaude binary for each platform when a version tag is
+# pushed, and attaches the builds and their checksums to a GitHub release.
+# scripts/install.sh downloads from there and checks the checksum.
+#
+# The build jobs can only read the repository. One job, which runs no code
+# from the repository or its dependencies, may write the release. Actions are
+# pinned to a commit, with the version of that commit beside it.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { runner: ubuntu-latest, target: bun-linux-x64, name: mclaude-linux-x64 }
+          - { runner: ubuntu-latest, target: bun-linux-arm64, name: mclaude-linux-arm64 }
+          # Built on a Mac, so the binary is signed the way macOS expects.
+          - { runner: macos-latest, target: bun-darwin-arm64, name: mclaude-darwin-arm64 }
+          - { runner: macos-latest, target: bun-darwin-x64, name: mclaude-darwin-x64 }
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun run typecheck && bun run lint
+      - run: bun scripts/embed-plugin.ts
+      - run: bun build --compile --minify --target=${{ matrix.target }} src/cli.ts --outfile dist/${{ matrix.name }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ matrix.name }}
+          path: dist/${{ matrix.name }}
+          if-no-files-found: error
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Write checksums
+        run: cd dist && sha256sum mclaude-* > SHA256SUMS && cat SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" dist/mclaude-* dist/SHA256SUMS --repo "$GITHUB_REPOSITORY" --title "$TAG" --generate-notes

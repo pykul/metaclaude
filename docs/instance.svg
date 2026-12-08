@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="935" height="491" viewBox="0 0 935 491" role="img" aria-label="The page of one instance: a new session, resume, incognito, and its settings">
+<title>The page of one instance: a new session, resume, incognito, and its settings</title>
+<rect width="100%" height="100%" rx="10" fill="#1b1b1f"/>
+<circle cx="20" cy="18" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18" r="5.5" fill="#febc2e"/><circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect x="22.4" y="40.0" width="8.7" height="19.3" fill="rgb(255,154,77)"/>
+<rect x="30.8" y="40.0" width="4.5" height="9.8" fill="rgb(255,154,77)"/>
+<rect x="30.8" y="49.5" width="8.7" height="9.8" fill="rgb(255,154,77)"/>
+<rect x="51.8" y="40.0" width="4.5" height="9.8" fill="rgb(255,154,77)"/>
+<rect x="47.6" y="49.5" width="8.7" height="9.8" fill="rgb(255,154,77)"/>
+<rect x="56.0" y="40.0" width="8.7" height="19.3" fill="rgb(255,154,77)"/>
+<text x="89.6" y="54" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">Metaclaude</text>
+<text x="182.0" y="54" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">0.3.0</text>
+<rect x="22.4" y="59.0" width="8.7" height="19.3" fill="rgb(244,99,143)"/>
+<rect x="30.8" y="59.0" width="8.7" height="9.8" fill="rgb(244,99,143)"/>
+<rect x="35.0" y="68.5" width="4.5" height="9.8" fill="rgb(244,99,143)"/>
+<rect x="39.2" y="59.0" width="8.7" height="19.3" fill="rgb(244,99,143)"/>
+<rect x="47.6" y="59.0" width="8.7" height="9.8" fill="rgb(244,99,143)"/>
+<rect x="47.6" y="68.5" width="4.5" height="9.8" fill="rgb(244,99,143)"/>
+<rect x="56.0" y="59.0" width="8.7" height="19.3" fill="rgb(244,99,143)"/>
+<text x="89.6" y="73" textLength="336.0" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">Short sessions, all the context you need</text>
+<rect x="22.4" y="78.0" width="8.7" height="19.3" fill="rgb(160,107,255)"/>
+<rect x="39.2" y="78.0" width="8.7" height="9.8" fill="rgb(160,107,255)"/>
+<rect x="56.0" y="78.0" width="8.7" height="19.3" fill="rgb(160,107,255)"/>
+<text x="89.6" y="92" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">Claude Code 2.1.339</text>
+<rect x="14.0" y="116.0" width="840.3" height="2.2" fill="#e4e4e7"/>
+<text x="30.8" y="149" textLength="126.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7" font-weight="700">Instance "work"</text>
+<text x="30.8" y="168" textLength="268.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">~/.claude-work · claude.ai login</text>
+<text x="30.8" y="187" textLength="520.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">Every session here starts with: --dangerously-skip-permissions</text>
+<text x="30.8" y="225" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(177,185,249)">❯</text>
+<text x="47.6" y="225" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">1.</text>
+<text x="81.2" y="225" textLength="92.4" lengthAdjust="spacingAndGlyphs" fill="rgb(177,185,249)" font-weight="700">New session</text>
+<text x="249.2" y="225" textLength="285.6" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">start Claude Code in this instance</text>
+<text x="47.6" y="244" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">2.</text>
+<text x="81.2" y="244" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Resume a session</text>
+<text x="249.2" y="244" textLength="327.6" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">pick up a conversation where it stopped</text>
+<text x="47.6" y="263" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">3.</text>
+<text x="81.2" y="263" textLength="142.8" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Incognito session</text>
+<text x="249.2" y="263" textLength="403.2" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">starts empty; nothing is saved unless you say so</text>
+<text x="47.6" y="301" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">m</text>
+<text x="81.2" y="301" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">Manage</text>
+<text x="249.2" y="301" textLength="361.2" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">rename, make default, default flags, remove</text>
+<text x="30.8" y="472" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">↑/↓</text>
+<text x="64.4" y="472" textLength="92.4" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">to navigate</text>
+<text x="165.2" y="472" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">·</text>
+<text x="182.0" y="472" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">Enter</text>
+<text x="232.4" y="472" textLength="75.6" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">to choose</text>
+<text x="316.4" y="472" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="rgb(153,153,153)">·</text>
+<text x="333.2" y="472" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="rgb(215,119,87)" font-weight="700">Esc</text>
+<text x="366.8" y="472" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#e4e4e7">to go back</text>
+</g>
+</svg>

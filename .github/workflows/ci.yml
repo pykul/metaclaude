@@ -1,0 +1,37 @@
+# Runs the check and the build for every pull request and every push to main,
+# on Linux and on macOS. The tests never start the real claude: they run a
+# stand-in, so nothing here needs a login or makes a model request.
+#
+# The jobs can only read the repository, and no secret is handed to them.
+# Actions are pinned to a commit, with the version of that commit beside it,
+# as in release.yml.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun run check
+      - run: bun run build

@@ -1,0 +1,14 @@
+{
+  "name": "metaclaude",
+  "description": "Metaclaude: short sessions with all the context you need. This marketplace holds its plugin.",
+  "owner": {
+    "name": "pykul"
+  },
+  "plugins": [
+    {
+      "name": "mclaude",
+      "source": "./plugin",
+      "description": "Metaclaude inside a session: /mclaude opens the library of what this instance holds, its memory files, skills and conversations, to read, search, attach and pin. It needs the mclaude program."
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+#!/usr/bin/env bun
+// A stand-in for `claude` in tests. It starts no session and talks to no one.
+//
+// - Writes what it was given (arguments, environment, folder) to the file
+//   named by STUB_RECORD, so a test can read exactly what mclaude passed on.
+// - Answers `--version`, and answers `auth status` from `stub-auth.json` in
+//   its config folder, or "not logged in" when that file is missing.
+// - Plays the policy check: `plugin list` fails when STUB_REFUSE_PLUGIN is
+//   set, and `--init-only` runs the plugin's hook unless STUB_REFUSE_HOOKS is set.
+// - For a session, with STUB_RUN_HOOK it runs the plugin's two SessionStart
+//   hooks as Claude Code would, at the same time, and records the answers.
+//   With STUB_SUBAGENT naming an agent type, it then runs the two
+//   SubagentStart hooks as for a subagent of that type. With STUB_SNAPSHOT it
+//   copies the launch's folder there, because mclaude removes it when the
+//   session ends.
+//   With STUB_WRITE_TRANSCRIPT it leaves a transcript in its config folder.
+// - With STUB_REPLY, a `-p` run prints that reply and notes its standard input.
+// - Answers `agents --json` as Claude Code lists an instance's sessions: from
+//   `stub-agents.json` in its config folder, or an empty list. It fails when
+//   agent view is switched off for the call, or with STUB_AGENTS_FAIL. This
+//   call is not written to STUB_RECORD, which stays the session's.
+// - With STUB_BACKGROUND naming an ID, the session goes to the background as
+//   after `/bg`: a new session starts under that ID, its hooks run with
+//   CLAUDE_JOB_DIR set (unless STUB_BACKGROUND_NO_HOOK), the list of sessions
+//   gets it, and this process exits while that session "runs on".
+// - Exits with STUB_EXIT, or ends itself with the signal named by STUB_SIGNAL.
+//   With STUB_WAIT, a session waits for a signal and writes its name beside the record.
+
+import { randomUUID } from 'node:crypto'
+import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+const args = process.argv.slice(2)
+const env = process.env
+const configFolder = env.CLAUDE_CONFIG_DIR ?? join(env.HOME ?? '', '.claude')
+const agentsFile = join(configFolder, 'stub-agents.json')
+
+if (args[0] === 'agents' && args.includes('--json')) {
+  if (env.STUB_AGENTS_LOG) {
+    writeFileSync(env.STUB_AGENTS_LOG, `${args.join(' ')}\n`, { flag: 'a' })
+  }
+  if (env.CLAUDE_CODE_DISABLE_AGENT_VIEW) {
+    console.log("'claude agents --json' is disabled by CLAUDE_CODE_DISABLE_AGENT_VIEW.")
+    process.exit(1)
+  }
+  if (env.STUB_AGENTS_FAIL) process.exit(1)
+  console.log(existsSync(agentsFile) ? readFileSync(agentsFile, 'utf8') : '[]')
+  process.exit(0)
+}
+const value = (flag: string) =>
+  args.find((arg) => arg.startsWith(`${flag}=`))?.slice(flag.length + 1)
+
+/** Runs two hooks at once, as Claude Code does, and returns what each printed. */
+async function runHooks(
+  names: [string, string],
+  details: Record<string, string>,
+  more: Record<string, string> = {},
+): Promise<[string, string]> {
+  const bin = env.MCLAUDE_BIN
+  if (!bin) return ['', '']
+  const input = JSON.stringify({ ...details, cwd: process.cwd() })
+  const run = async (name: string) => {
+    const child = Bun.spawn([bin, 'hook', name], {
+      stdin: Buffer.from(input),
+      stdout: 'pipe',
+      stderr: 'inherit',
+      env: { ...(env as Record<string, string>), ...more },
+    })
+    const text = await new Response(child.stdout).text()
+    await child.exited
+    return text
+  }
+  return Promise.all([run(names[0]), run(names[1])])
+}
+
+const sessionHooks = (sessionId: string, source: string, more: Record<string, string> = {}) =>
+  runHooks(['session-start', 'session-memory'], { session_id: sessionId, source }, more)
+
+const record: Record<string, unknown> = {
+  args,
+  env,
+  cwd: process.cwd(),
+  stdinIsTerminal: !!process.stdin.isTTY,
+}
+// mclaude asks `claude` several things at once, such as the version and the
+// login of each instance. Each of those is this program, and all of them write
+// the one record. So a record is written beside its place and moved there
+// whole: a test then reads what one call was handed, never a mix of two.
+const save = () => {
+  if (!env.STUB_RECORD) return
+  const draft = `${env.STUB_RECORD}.${process.pid}.draft`
+  writeFileSync(draft, JSON.stringify(record))
+  renameSync(draft, env.STUB_RECORD)
+}
+save()
+
+if (args.length === 1 && args[0] === '--version') {
+  console.log(`${env.STUB_VERSION ?? '2.1.337'} (Claude Code)`)
+  process.exit(0)
+}
+
+if (args[0] === 'auth' && args[1] === 'status') {
+  const configDir = env.CLAUDE_CONFIG_DIR ?? ''
+  const file = join(configDir, 'stub-auth.json')
+  const status = existsSync(file)
+    ? JSON.parse(readFileSync(file, 'utf8'))
+    : { loggedIn: false, authMethod: 'none', apiProvider: 'firstParty' }
+  // Like the real one: a key in the environment wins over a stored login.
+  if (env.ANTHROPIC_API_KEY) {
+    Object.assign(status, { loggedIn: true, authMethod: 'api_key', apiKeySource: 'ANTHROPIC_API_KEY' })
+  }
+  console.log(JSON.stringify({ ...status, configDirectory: configDir }, null, 2))
+  process.exit(status.loggedIn ? 0 : 1)
+}
+
+if (args.includes('plugin') && args.includes('list')) {
+  // STUB_PLUGIN_LIST_EXIT stands for a crash: an exit code that is neither yes nor no.
+  if (env.STUB_PLUGIN_LIST_EXIT) process.exit(Number(env.STUB_PLUGIN_LIST_EXIT))
+  process.exit(env.STUB_REFUSE_PLUGIN ? 1 : 0)
+}
+
+if (args.includes('--init-only')) {
+  const marks = env.MCLAUDE_PROBE
+  if (marks) {
+    if (!env.STUB_REFUSE_HOOKS) await sessionHooks(value('--session-id') ?? '', 'startup')
+  }
+  process.exit(0)
+}
+
+// From here on this is a session.
+const sessionId = value('--session-id') ?? value('--resume') ?? env.STUB_SESSION ?? ''
+if (env.STUB_RUN_HOOK) {
+  const [index, memory] = await sessionHooks(
+    sessionId,
+    env.STUB_RUN_HOOK === '1' ? 'startup' : env.STUB_RUN_HOOK,
+  )
+  record.hookOutput = index
+  record.memoryOutput = memory
+  save()
+}
+if (env.STUB_SUBAGENT) {
+  record.subagentOutput = await runHooks(['subagent-memory', 'subagent-index'], {
+    session_id: sessionId,
+    hook_event_name: 'SubagentStart',
+    agent_id: 'agent-1',
+    agent_type: env.STUB_SUBAGENT,
+  })
+  save()
+}
+if (env.STUB_SNAPSHOT && env.MCLAUDE_HOME && env.MCLAUDE_LAUNCH) {
+  const folder = join(env.MCLAUDE_HOME, 'run', env.MCLAUDE_LAUNCH)
+  if (existsSync(folder)) cpSync(folder, env.STUB_SNAPSHOT, { recursive: true })
+}
+if (env.STUB_WRITE_TRANSCRIPT && env.CLAUDE_CONFIG_DIR) {
+  const id = sessionId || '99999999-0000-4000-8000-000000000000'
+  const folder = join(env.CLAUDE_CONFIG_DIR, 'projects', process.cwd().replace(/[^a-zA-Z0-9]/g, '-'))
+  mkdirSync(join(folder, id, 'tool-results'), { recursive: true })
+  writeFileSync(join(folder, id, 'tool-results', 'one.txt'), 'output')
+  writeFileSync(
+    join(folder, `${id}.jsonl`),
+    `${JSON.stringify({ type: 'user', message: { role: 'user', content: 'An incognito question.' }, timestamp: '2026-12-05T10:00:00.000Z', cwd: process.cwd(), sessionId: id })}\n`,
+  )
+  writeFileSync(join(env.CLAUDE_CONFIG_DIR, '.credentials.json'), '{"stub":"login"}')
+  writeFileSync(join(env.CLAUDE_CONFIG_DIR, '.claude.json'), '{"stub":"state"}')
+  writeFileSync(join(env.CLAUDE_CONFIG_DIR, 'history.jsonl'), '{}\n')
+}
+
+if (env.STUB_BACKGROUND) {
+  // As after `/bg`: the conversation goes on in a new session that the
+  // supervisor runs, and this process returns to whoever started it.
+  const job = env.STUB_BACKGROUND
+  const moved = env.STUB_BACKGROUND_SESSION ?? randomUUID()
+  if (!env.STUB_BACKGROUND_NO_HOOK) {
+    await sessionHooks(moved, 'fork', { CLAUDE_JOB_DIR: join(configFolder, 'jobs', job) })
+  }
+  const listed = existsSync(agentsFile) ? JSON.parse(readFileSync(agentsFile, 'utf8')) : []
+  mkdirSync(configFolder, { recursive: true })
+  writeFileSync(
+    agentsFile,
+    JSON.stringify([
+      ...listed,
+      {
+        id: job,
+        cwd: process.cwd(),
+        kind: 'background',
+        startedAt: Date.now(),
+        sessionId: moved,
+        name: 'a stand-in',
+        state: 'working',
+      },
+    ]),
+  )
+  record.background = { job, sessionId: moved }
+  save()
+  process.exit(Number(env.STUB_EXIT ?? 0))
+}
+
+if (env.STUB_REPLY !== undefined && args.includes('-p')) {
+  // A print-mode request: note what came in on standard input, and answer.
+  record.stdin = await Bun.stdin.text()
+  save()
+  console.log(env.STUB_REPLY)
+  process.exit(env.STUB_REPLY === '' ? 1 : 0)
+}
+
+if (env.STUB_WAIT) {
+  // Stay alive until a signal arrives, and note which one.
+  for (const signal of ['SIGTERM', 'SIGHUP', 'SIGINT'] as const) {
+    process.on(signal, () => {
+      writeFileSync(`${env.STUB_RECORD}.signal`, signal)
+      process.exit(0)
+    })
+  }
+  writeFileSync(`${env.STUB_RECORD}.ready`, String(process.pid))
+  setInterval(() => {}, 1000)
+} else {
+  if (env.STUB_SIGNAL) process.kill(process.pid, env.STUB_SIGNAL)
+  process.exit(Number(env.STUB_EXIT ?? 0))
+}

@@ -1,0 +1,39 @@
+{
+  "name": "metaclaude",
+  "version": "0.3.0",
+  "description": "Attach any conversation, memory file or skill to any Claude Code session, from any of your accounts. All of it sits in one library that you can search from any session, and a conversation never has to be loaded in full. Pin what every session should know. For Claude Code in the terminal.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "mclaude": "src/cli.ts"
+  },
+  "scripts": {
+    "dev": "bun src/cli.ts",
+    "build": "bun scripts/embed-plugin.ts && bun build --compile --minify src/cli.ts --outfile dist/mclaude",
+    "build:mac": "bun scripts/embed-plugin.ts && bun build --compile --minify --target=bun-darwin-arm64 src/cli.ts --outfile dist/mclaude-darwin-arm64",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "bun run typecheck && bun run lint && bun test",
+    "embed": "bun scripts/embed-plugin.ts",
+    "bench": "bun scripts/bench/run.ts",
+    "bench:report": "bun scripts/bench/report.ts",
+    "demo": "bun scripts/demo/run.ts",
+    "screenshots": "bun scripts/screenshots.ts",
+    "icon": "bun scripts/icon.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.3",
+    "ink-testing-library": "^4.0.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "ink": "^8.0.0",
+    "react": "^19.3.1",
+    "react-devtools-core": "file:stubs/react-devtools-core"
+  }
+}

@@ -1,0 +1,17 @@
+#!/bin/sh
+# Runs mclaude from source for a try by hand, without touching anything real.
+#
+# HOME and MCLAUDE_HOME point into .dev/, which git ignores. So ~/.mclaude is
+# not used, and "~/.claude-<name>" for a new instance lands under .dev/home.
+# Add instances whose folders are under .dev/ too, never a real config folder.
+#
+# The rest of your shell's environment is kept on purpose, a key included:
+# mclaude is what has to keep it away from claude.
+#
+# usage:   scripts/dev-mclaude <mclaude arguments...>
+# example: scripts/dev-mclaude instances add dev .dev/instances/dev
+#          scripts/dev-mclaude dev auth status
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+mkdir -p "$ROOT/.dev/home"
+HOME="$ROOT/.dev/home" MCLAUDE_HOME="$ROOT/.dev/mclaude" exec bun "$ROOT/src/cli.ts" "$@"
