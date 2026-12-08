@@ -42,7 +42,7 @@ The lines that say what Metaclaude is:
 - Headline, in the README: Short sessions. All the context you need.
 - Under it, in the README: Attach any conversation, memory file or skill to any Claude Code session, from any of your accounts.
 - Tagline, on the banner of the screens and as the first line of `--help`: Short sessions, all the context you need
-- Description, in `package.json` and on the repository: Attach any conversation, memory file or skill to any Claude Code session, from any of your accounts. All of it sits in one library that you can search from any session, and a conversation never has to be loaded in full. Pin what every session should know. For Claude Code in the terminal.
+- Description, in `package.json` and on the repository: Attach any conversation, memory file or skill to any Claude Code session, from any of your accounts. All of it sits in one library that you can search from any session, and a conversation never has to be loaded in full. Pin what every session should know. For Claude Code in the terminal, on macOS and Linux.
 - Marketplace, in `.claude-plugin/marketplace.json`: Metaclaude: short sessions with all the context you need. This marketplace holds its plugin.
 - The move to show wherever Metaclaude is shown: a fresh session with the long one attached. The screens come first, because they are what people use: `mclaude`, find the conversation in the library, and choose "New session with this attached". `mclaude work --attach 3f2a` is the same move from the shell, and the README has it in a fold.
 
